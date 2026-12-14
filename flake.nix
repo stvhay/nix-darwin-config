@@ -54,6 +54,11 @@
           /var/log/nixdarwin-upgrade.log          644  3     512  *     J
           /var/log/nixdarwin-upgrade-error.log    644  3     512  *     J
         '';
+        etc."newsyslog.d/nix-cache-maintenance.conf".text = ''
+          # logfilename                              mode count size when  flags
+          /var/log/nix-cache-maintenance.log          644  3     512  *     J
+          /var/log/nix-cache-maintenance-error.log    644  3     512  *     J
+        '';
         shells = [ pkgs.bash ];
         systemPackages = import ./conf/environment.systemPackages.nix pkgs;
         variables = {
@@ -73,6 +78,7 @@
       };
 
       launchd.daemons.nixDarwinUpgrade = import ./conf/launchd.daemons.nixDarwinUpgrade.nix pkgs;
+      launchd.daemons.nixCacheMaintenance = import ./conf/launchd.daemons.nixCacheMaintenance.nix pkgs;
       programs = import ./conf/programs.nix;
       security = import ./conf/security.nix;
       system = import ./conf/system.nix self;

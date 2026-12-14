@@ -40,6 +40,7 @@ as practicable.
 | homebrew.casks.nix | homebrew casks |
 | homebrew.masApps.nix | Apple store |
 | launchd.daemons.nixDarwinUpgrade.nix | autoupgrade daemon |
+| launchd.daemons.nixCacheMaintenance.nix | nightly Nix GC, store optimise & cache maintenance daemon |
 | programs.nix | activate/configure various nix features |
 | security.nix | apple security settings |
 | system.nix | apple system settings |
