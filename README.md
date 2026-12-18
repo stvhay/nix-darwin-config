@@ -1,6 +1,6 @@
 # My nix-darwin configuration
 
-## Nix Instllation
+## Nix Installation
 
 Nix was installed using the recommended script by https://nixos.org/ .
 
